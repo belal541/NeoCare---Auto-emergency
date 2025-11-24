@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة التحكم - NeoCare</title>
+    <link rel="stylesheet" href="master.css">
+    <meta name="description" content="نظام طوارئ ذكي ينقذ الحياة تلقائياً من خلال مراقبة العلامات الحيوية والاتصال بالإسعاف في حالات الطوارئ.">
+    <meta name="keywords" content="NeoCare, نظام طوارئ, مراقبة العلامات الحيوية, اتصال بالإسعاف, إنقاذ الحياة, انخفاض السكر, ارتفاع الضغط, الإغماء">
+    <meta name="author" content="Bilal Farag, Abd El-Rahman Abd El-Azez">
+    <link rel="shortcut icon" href="Icon.png" type="image/x-icon">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h2>Neo Care</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="../index.html" class="nav-link">الرئيسية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="control.html" class="nav-link active">لوحة التحكم</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="about.html" class="nav-link">عن النظام</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link">اتصل بنا</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="control-main">
+        <h1 class="page-title">لوحة التحكم والمحاكاة</h1>
+        
+        <div class="control-container">
+            <div class="monitoring-panel">
+                <h2>مراقبة العلامات الحيوية</h2>
+                <div class="vitals-container">
+                    <div class="vital-card">
+                        <div class="vital-header">
+                            <h3>مستوى السكر</h3>
+                            <span class="status-indicator normal"></span>
+                        </div>
+                        <div class="vital-value" id="sugar-value">95</div>
+                        <div class="vital-unit">mg/dL</div>
+                        <div class="vital-range">
+                            <span>70</span>
+                            <span>140</span>
+                        </div>
+                    </div>
+                    
+                    <div class="vital-card">
+                        <div class="vital-header">
+                            <h3>ضغط الدم</h3>
+                            <span class="status-indicator normal"></span>
+                        </div>
+                        <div class="vital-value" id="pressure-value">120/80</div>
+                        <div class="vital-unit">mmHg</div>
+                        <div class="vital-range">
+                            <span>90/60</span>
+                            <span>140/90</span>
+                        </div>
+                    </div>
+                    
+                    <div class="vital-card">
+                        <div class="vital-header">
+                            <h3>معدل النبض</h3>
+                            <span class="status-indicator normal"></span>
+                        </div>
+                        <div class="vital-value" id="pulse-value">72</div>
+                        <div class="vital-unit">نبضة/دقيقة</div>
+                        <div class="vital-range">
+                            <span>60</span>
+                            <span>100</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="status-overview">
+                    <div class="status-card">
+                        <h3>حالة المستخدم</h3>
+                        <div class="user-status" id="user-status">طبيعي</div>
+                    </div>
+                    
+                    <div class="status-card">
+                        <h3>حالة الجهاز</h3>
+                        <div class="device-status" id="device-status">متصل</div>
+                    </div>
+                    
+                    <div class="status-card">
+                        <h3>آخر تحديث</h3>
+                        <div class="last-update" id="last-update">--:--:--</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="simulation-panel">
+                <h2>محاكاة حالة الطوارئ</h2>
+                <div class="animation-container">
+                    <div class="person" id="person">
+                        <div class="head"></div>
+                        <div class="body"></div>
+                        <div class="arm left-arm"></div>
+                        <div class="arm right-arm"></div>
+                        <div class="leg left-leg"></div>
+                        <div class="leg right-leg"></div>
+                        <div class="device" id="device"></div>
+                    </div>
+                </div>
+                
+                <div class="simulation-controls">
+                    <button class="btn btn-primary" id="start-simulation">بدء المحاكاة</button>
+                    <button class="btn btn-secondary" id="reset-simulation">إعادة التعيين</button>
+                </div>
+                
+                <div class="emergency-log" id="emergency-log">
+                    <h3>سجل الطوارئ</h3>
+                    <div class="log-messages" id="log-messages">
+                        <!-- سيتم إضافة الرسائل هنا ديناميكياً -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>NeoCare</h3>
+                <p>نظام طوارئ ذكي ينقذ الحياة تلقائياً</p>
+            </div>
+            <div class="footer-section">
+                <h3>روابط سريعة</h3>
+                <ul>
+                    <li><a href="../index.html">الرئيسية</a></li>
+                    <li><a href="control.html">لوحة التحكم</a></li>
+                    <li><a href="about.html">عن النظام</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>اتصل بنا</h3>
+                <p>هاتف: 0123456789</p>
+                <p>البريد الإلكتروني: info@neocare.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2023 NeoCare. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="master.js"></script>
+</body>
+</html>
